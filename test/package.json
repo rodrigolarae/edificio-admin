@@ -1,0 +1,7 @@
+{
+  "name": "vecinoo-pruebas",
+  "private": true,
+  "description": "Pruebas automáticas de Vecinoo. No se instalan en Vercel: viven en su propia carpeta.",
+  "scripts": { "test": "node run.js" },
+  "devDependencies": { "jsdom": "^24.1.0" }
+}
